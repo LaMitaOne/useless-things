@@ -11,7 +11,12 @@ Anyway, maybe someone out there can actually compile the DLL or find one somewhe
  **WebGPU4Delphi**          
       
 Is the start of a port of https://github.com/eliemichel/WebGPU-Cpp. The DLL loads, you get a surface, and yea... then loading something into it... BOOM! It explodes right into your face. Nah, seriously: It crashes constantly. I tried around a lot but couldn't get it running properly, so I let it be for now. But if someone wants to pick up the fight... this is a starting point. Got a color painted now yipeee but a cube crash at shader or pipeline...but anyway a bit more now...     
-                  
+     
+**Lenovo-IdeaPad-Backlight-Probe**    
+   
+A quick code-first FMX probe to control the keyboard backlight on Lenovo IdeaPad laptops directly via the `\\.\EnergyDrv` ACPI driver IOCTLs (for building an auto-off idle timer). On my older IdeaPad 5 (Ryzen 4500U), the Embedded Controller sadly keeps `Fn + Space` completely isolated from Windows, so the driver just shrugs and does nothing. However, on newer IdeaPad / Yoga models (2022/2023+ BIOS revisions with IOCTL `0x83102144` or `0x831020C4` support), this should actually work right out of the box! (maybe)    
+<img height="200" alt="Unbenannt" src="https://github.com/user-attachments/assets/37f4e5c7-4eea-452a-ae30-70280c7a534d" />
+                       
  **SkiaAdventure Isometric**          
 -Working but only basics      
 <img  height="200" alt="adventure" src="https://github.com/user-attachments/assets/085b71d7-e185-4a94-ae84-26e70d3838c5" />      
